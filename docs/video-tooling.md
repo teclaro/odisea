@@ -11,17 +11,26 @@ Selección hecha el 29 de noviembre de 2026 a partir de varias listas de reposit
 3. GSAP (github.com/greensock/GSAP): tiempos y curvas de animación. Gratuito, con licencia propia.
 4. HyperFrames (github.com/heygen-com/hyperframes): animación en HTML renderizada a video.
 5. Three.js (github.com/mrdoob/three.js): 3D en navegador. Ya se usa en este repositorio.
-6. Whisper (github.com/openai/whisper): marcas de tiempo por palabra para subtítulos.
+6. WhisperX (github.com/m-bain/whisperX): subtítulos con alineación por palabra más precisa que Whisper, al que reemplaza.
+7. Manim (github.com/ManimCommunity/manim): fórmulas, curvas y gráficos animados. El más útil para explicar conceptos de mercado.
+8. librosa (github.com/librosa/librosa): detecta los tiempos de la música para sincronizar cortes.
 
 ### Análisis de referencias y estilos
 
 1. Rea-Video (github.com/JuneYaooo/rea-video): desglosa un video plano por plano e indica si fue filmado, generado o programado. Rinde mejor en videos de presentador y entrevista. No renderiza.
 2. Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar): catálogo de estilos de película hechos en código. Licencia mixta, con la documentación bajo uso no comercial.
+3. reanimate (github.com/NiazMorshed2007/reanimate): recrea una animación de referencia (URL, MP4, GIF o Lottie) y la compara cuadro a cuadro en 2 a 5 rondas. Licencia MIT, requiere Bun.
+
+### Criterio de animación
+
+1. motion-design-skill (github.com/LottieFiles/motion-design-skill): el agente decide tiempos, curvas y coreografía antes de escribir código. Licencia MIT. Para renderizar a MP4 o Lottie necesita el MCP de LottieFiles.
+2. motionmaxxing (github.com/Tejashmakwana/motionmaxxing): protocolo de diez pasos, de la idea a la revisión, con controles de calidad automáticos. Licencia Apache 2.0, versión temprana. Requiere Node 22, Python 3, FFmpeg y Chrome.
 
 ### 3D y sonido
 
 1. MCP for Blender (github.com/ahujasid/mcp-for-blender, antes blender-mcp): el agente controla Blender. Integración de terceros, licencia MIT. Los resultados requieren retoque manual.
-2. earshot (github.com/Leonxlnx/earshot): el agente escucha, revisa y genera sonido en CPU.
+2. blender-skills (github.com/EL4CTEO/blender-skills): 22 skills de técnica de Blender (modelado, materiales, iluminación, QA). Complementa al MCP. Licencia MIT, requiere Blender 5.2 o superior.
+3. earshot (github.com/Leonxlnx/earshot): el agente escucha, revisa y genera sonido en CPU.
 
 ## Descartados o en espera
 
@@ -30,6 +39,10 @@ Selección hecha el 29 de noviembre de 2026 a partir de varias listas de reposit
 3. PixelFX: efectos de pixel art, nicho de videojuegos.
 4. yt-dlp: útil para referencias, con riesgo de términos de uso si se publica material ajeno.
 5. Colecciones de prompts (Awesome Opus 5.5 Videos): solo como inspiración.
+6. three.quarks, react-postprocessing y Tweakpane: útiles solo para 3D web y ajuste fino.
+7. cinetic: tráileres de lanzamiento, mismo autor de earshot.
+8. mg-styles-15, huashu-art-motion y anidoodle: sin revisar el código ni la licencia. Leer antes de instalar.
+9. Openverse: API de audio e imágenes Creative Commons. Revisar la licencia de cada pista, algunas exigen atribución o prohíben el uso comercial.
 
 ## Reglas de trabajo
 
